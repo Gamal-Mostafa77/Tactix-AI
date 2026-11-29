@@ -1,3 +1,8 @@
+#main code (339-379)
+#all lines minimax except \|/
+#(361-364)alpha-beta for hacker 
+#(375-378)alpha-bata for defender
+#Rakezo Bellah
 def minimax(net, state, depth, alpha, beta, stats, max_blocks=None, use_pruning=True):
     stats["visited"] += 1
 
