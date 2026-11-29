@@ -1,3 +1,4 @@
+# main code (300-337)
 def terminal_value(net, state, depth_left):
     pos, blocked, _ = state
     if pos == net.target:
