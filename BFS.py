@@ -1,3 +1,4 @@
+#main code (108-128)
 def shortest_distance(self, start, blocked):
     """BFS: length of the shortest path start -> Server (inf if none)."""
     key = (start, blocked)
