@@ -1,3 +1,4 @@
+#main code (130-152)
 def count_routes(self, start, blocked, limit=ROUTE_CAP):
     key = (start, blocked)
     if key in self._route_cache:
